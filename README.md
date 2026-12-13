@@ -41,6 +41,11 @@ rights reserved (read and cite, don't copy).
 
 - [sp16-emulator](https://github.com/noturderek/sp16-emulator) - Runs the SP-16's own firmware update on a computer, with a virtual panel. Unlicense.
 - [PioneerSP16FirmwareResearch](https://github.com/mtaylortech/PioneerSP16FirmwareResearch) - Archived research notes: update format, `.prj` parser, MIDI chart, bit-exact models of four 1.60 effects, symbols and a QEMU board emulator. MIT / CC BY 4.0.
+- [DriftOS](https://github.com/hdslave/DriftOS) - Open-source sampler and groovebox OS for the SP-16 (and Linux). AGPL-3.0.
+- [SPante](https://github.com/hdslave/SPante) - Network audio for the SP-16: paired 16-track RTP / L24 transport, receiver engine and test tools for DriftOS and DriftNet. Apache-2.0.
+- [DriftNet](https://github.com/hdslave/DriftNet) - Mac app and 16-channel CoreAudio device for recording an SP-16 running DriftOS over SPante. Apache-2.0.
+- [hdslave-Synths-and-Drum-Machines](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines) - Ten instruments and an effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Own free-use plug-in licence.
+- [sp16-tracker](https://github.com/adamcathersides/sp16-tracker) - WIP tracker mode for the SP-16, based on freesp16. AGPL-3.0.
 
 ## TORAIZ SQUID
 
