@@ -89,6 +89,7 @@ Same approach as the TORAIZ emulators: the unit's own firmware under QEMU.
 These change the software on a real unit. Read each project's warnings; a failed flash can brick the player.
 
 - [cdj3k-mods](https://github.com/nsaintot/cdj3k-mods) - Quality-of-life features for the CDJ-3000.
+- [cueline](https://github.com/feers77/cueline) - CDJ-2000NXS2 custom firmware UI in the CDJ-3000 style: 60 fps waveforms, KEY SHIFT / KEY SYNC, Link Cue previews; built by you from the official 1.87 update, back to stock any time; no Pioneer files included. Apache-2.0.
 - [xdj-az-mods](https://github.com/Kyle-Hosman/xdj-az-mods) - XDJ-AZ root and community mods.
 - [az-mods-sdk](https://github.com/Kyle-Hosman/az-mods-sdk) - SDK for writing AZ-MODS community mods: header, build container, template mod, packer and guidelines. GPL-3.0.
 - [az-mods-index](https://github.com/Kyle-Hosman/az-mods-index) - The reviewed list of community mod repositories an XDJ-AZ running AZ-MODS shows by default. MIT.
@@ -184,7 +185,7 @@ Software CDJs and mixers on the network: something for a DJS-1000 or SP-16 to sy
 
 - [CDJ_DJM_Emulator](https://github.com/OllieCross/CDJ_DJM_Emulator) - Up to four virtual CDJs and a DJM on a software LAN, for DJ Link consumers.
 - [vynull](https://github.com/vynulldev/vynull) - Virtual CDJ and rekordbox source for Linux: serves music to CDJs with waveforms, beat grids and cues. GPL-3.0.
-- [OpenProLink](https://github.com/Cd1s/OpenProLink) - CDJ-3000 / XDJ simulator in Go, plus a capture suite for CDJ, XDJ and DJM traffic.
+- [OpenProLink](https://github.com/Cd1s/OpenProLink) - Virtual CDJ-3000 that serves a rekordbox USB to the device under test, watched from a web page, plus `prolink-probe`, which records and decodes what real CDJs, XDJs and DJMs send (captures wanted). Go. MIT.
 
 ### Libraries
 
@@ -224,6 +225,7 @@ Out-there possibilities.
 - [freedj-3000](https://github.com/audiodestrukt/freedj-3000) - Open-hardware DJ deck (Rust).
 - [CDJ-100S-STM32F7-Display](https://github.com/spectran/CDJ-100S-STM32F7-Display) - STM32F746-Discovery board project for the CDJ-100S, with SD playback.
 - [ESPDJ-3000](https://github.com/johnnyclem/ESPDJ-3000) - CDJ-3000 look-alike on an ESP32 with a 1.28" round display.
+- [cdj3000-m3dsai](https://github.com/captmeds/cdj3000-m3dsai) - PRODJ3000: a browser DJ studio styled on the CDJ-3000 and DJM-A9. PolyForm Noncommercial 1.0.0 (paid licence for commercial use).
 
 ## See also
 
