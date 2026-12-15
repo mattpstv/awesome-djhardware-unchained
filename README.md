@@ -110,6 +110,7 @@ These change the software on a real unit. Read each project's warnings; a failed
 - [booth](https://github.com/jwilkins/booth) - Writes CDJ USB drives without rekordbox, in both the legacy and the newer on-drive format.
 - [rbxport](https://github.com/chrisle/rbxport) - Music library manager with USB export and DJ Link.
 - [dj-usb-tkit](https://github.com/haivala/dj-usb-tkit) - Local-first library manager: analyse, convert and export playlists to USB for CDJ / XDJ and Engine DJ players, and repair broken drives.
+- [vdj-ui](https://github.com/teknopaul/vdj-ui) - Linux rekordbox alternative in C++ / Qt: playlists, beat grids, waveforms, "virtual pendrives" exported to Nexus-era sticks; also joins DJ Link as a virtual deck (become MASTER, sync MIDI gear such as a 909 to the CDJs, serve PC folders as a stick, pull live grid and cue edits). GPL-3.0.
 - [rekordbox-explorer](https://github.com/CarlosFranzetti/rekordbox-explorer) - Browses a rekordbox USB in the web browser, nothing uploaded.
 - [FableGear](https://github.com/fabledharbinger0993/FableGear) - rekordbox companion: relocating, duplicates, file names, key tagging, volume normalising.
 - [quantizer](https://github.com/deejay-tools/quantizer) - Straightens live-drummer tracks onto a constant BPM and writes the rekordbox grid (macOS, README in Italian). MIT.
