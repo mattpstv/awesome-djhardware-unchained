@@ -33,8 +33,8 @@ rights reserved (read and cite, don't copy).
 ## DJS-1000
 
 - [djs1000-emulator](https://github.com/noturderek/djs1000-emulator) - DJS-1000 port of the SP-16 emulator. Unlicense.
-- [djs1000-emu](https://github.com/commit-collective/djs1000-emu) - Independent emulator under QEMU user mode (Linux / WSL2) with PRO DJ LINK, live sampling and headphone output. GPL-2.0-or-later.
-- [deckbench](https://github.com/commit-collective/deckbench) - Simulated CDJs for testing the DJS-1000's SYNC and MASTER against.
+- [DJS-1000 emulator (Commit Collective)](https://github.com/commit-collective/djs1000-emulator) - Runs the stock DJS-1000 and TORAIZ SP-16 applications with a virtual panel and scripted testing. The Linux backend runs natively on Linux, in WSL2 on Windows, or in a Lima VM on Apple Silicon. GPL-2.0-or-later.
+- [Deckbench](https://github.com/commit-collective/deckbench) - Pro DJ Link test bench with simulated decks and a mixer, real-player monitoring, and repeatable test scenarios. MIT or Apache-2.0.
 - [djsvisuals](https://github.com/DirtySecretz/djsvisuals) - DJS-1000 visuals.
 - [app-template (feat/djs1000-v2)](https://github.com/jpanneton/app-template/tree/feat/djs1000-v2) - Starting point for your own apps on the DJS-1000 and SP-16, launched from a USB stick by the community boot menu: pads, keys, encoders, touch screen, LEDs, every audio output, DIN / USB MIDI, OpenGL ES; one build for both units. Branch of a fork of freesp16's app-template. AGPL-3.0.
 
