@@ -112,6 +112,10 @@ These change the software on a real unit. Read each project's warnings; a failed
 - [dj-usb-tkit](https://github.com/haivala/dj-usb-tkit) - Local-first library manager: analyse, convert and export playlists to USB for CDJ / XDJ and Engine DJ players, and repair broken drives.
 - [vdj-ui](https://github.com/teknopaul/vdj-ui) - Linux rekordbox alternative in C++ / Qt: playlists, beat grids, waveforms, "virtual pendrives" exported to Nexus-era sticks; also joins DJ Link as a virtual deck (become MASTER, sync MIDI gear such as a 909 to the CDJs, serve PC folders as a stick, pull live grid and cue edits). GPL-3.0.
 - [rekordpod](https://github.com/spreadsheetrizzard/rekordpod) - Turns a Rockbox-capable iPod Classic (6th / 7th gen) into a "smart DJ drive": browse, preview, edit cues and grids, rate and build playlists on the iPod, written back to `export.pdb` + ANLZ; plugs into players as a USB stick. Legacy Device Library only. Rockbox fork (GPL).
+- [reks](https://github.com/ninoman/reks-releases) - Library app: organise, analyse, prep sets, export USB sticks in both rekordbox formats with a dry run first; pre-alpha (CDJ-3000 tested). Releases repo.
+- [XTraktor](https://github.com/donwildman/XTraktor) - Traktor playlists to a rekordbox USB (OneLibrary + `export.pdb`) with Traktor's grids, cues and waveforms; Linux and Windows.
+- [duckbox](https://github.com/dprovder/duckbox) - DuckDB extension: an audio folder becomes a table, analysed, then `COPY`'d to a CDJ-ready USB.
+- [seabass](https://github.com/KDE/seabass) - KDE DJ toolbox: reads and manages libraries across rekordbox, Traktor and other catalogs (OneLibrary read-only). GPL-2.0.
 - [rekordbox-explorer](https://github.com/CarlosFranzetti/rekordbox-explorer) - Browses a rekordbox USB in the web browser, nothing uploaded.
 - [FableGear](https://github.com/fabledharbinger0993/FableGear) - rekordbox companion: relocating, duplicates, file names, key tagging, volume normalising.
 - [quantizer](https://github.com/deejay-tools/quantizer) - Straightens live-drummer tracks onto a constant BPM and writes the rekordbox grid (macOS, README in Italian). MIT.
@@ -121,6 +125,7 @@ These change the software on a real unit. Read each project's warnings; a failed
 - [rekordcrate](https://github.com/Holzhaus/rekordcrate) - Rust library and command-line tool for rekordbox device exports (`export.pdb`, ANLZ files), with JSON output. MPL-2.0.
 - [pyrekordbox](https://github.com/dylanljones/pyrekordbox) - Python package for the rekordbox database, XML, ANLZ and My Settings files.
 - [rekordbox-parser](https://github.com/evanpurkhiser/rekordbox-parser) - JavaScript parser for `export.pdb` files.
+- [rekordlib](https://github.com/acrilique/rekordlib) - Zig library: read, write and create `export.pdb` / `exportExt.pdb`, OneLibrary, ANLZ and the player settings files. MPL-2.0.
 - [onelibrary](https://github.com/v1vendi/onelibrary) - Tooling for the OneLibrary format.
 - [onelibrary-connect](https://github.com/chrisle/onelibrary-connect) - Reads OneLibrary (`exportLibrary.db`) databases.
 
