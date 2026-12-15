@@ -203,7 +203,6 @@ Software CDJs and mixers on the network: something for a DJS-1000 or SP-16 to sy
 - [prolink](https://github.com/usr-ein/prolink) - Rust.
 - [prodjlink-rs](https://github.com/Compellerai/prodjlink-rs) - Rust, for monitoring.
 - [prolink-cpp](https://github.com/grantHarris/prolink-cpp) - C++.
-- [libcdj](https://github.com/teknopaul/libcdj) - C, with command-line binaries.
 - [libcdj](https://github.com/teknopaul/libcdj) - C libraries and tools for DJ Link: message parsing (`libcdj`), virtual CDJs that join the network (`libvdj`, `vdj`), a packet dumper and a monitor; builds on a Raspberry Pi. No licence stated.
 
 ### Protocol analysis
