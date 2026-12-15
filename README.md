@@ -176,6 +176,7 @@ gear without DJ Link (a SQUID or AS-1 over MIDI, for example).
 - [ORVIK](https://github.com/Zesminseok/ORVIK) - DJ hardware to Resolume sync over TCNet.
 - [beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Triggers events and automates shows from what the players are doing.
 - [open-beat-control](https://github.com/Deep-Symmetry/open-beat-control) - A subset of beat-link over Open Sound Control.
+- [adj](https://github.com/teknopaul/adj) - Alsa DJ: beat-mix a drum machine or synth into a CDJ / XDJ set as if it were another deck (auto sync over DJ Link, precise nudge and tempo, quantised restart), played from a MIDI controller or game pad; runs headless on a Raspberry Pi. No licence stated.
 
 ### Monitoring
 
@@ -203,6 +204,7 @@ Software CDJs and mixers on the network: something for a DJS-1000 or SP-16 to sy
 - [prodjlink-rs](https://github.com/Compellerai/prodjlink-rs) - Rust, for monitoring.
 - [prolink-cpp](https://github.com/grantHarris/prolink-cpp) - C++.
 - [libcdj](https://github.com/teknopaul/libcdj) - C, with command-line binaries.
+- [libcdj](https://github.com/teknopaul/libcdj) - C libraries and tools for DJ Link: message parsing (`libcdj`), virtual CDJs that join the network (`libvdj`, `vdj`), a packet dumper and a monitor; builds on a Raspberry Pi. No licence stated.
 
 ### Protocol analysis
 
