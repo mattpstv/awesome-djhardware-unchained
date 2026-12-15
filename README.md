@@ -36,6 +36,7 @@ rights reserved (read and cite, don't copy).
 - [djs1000-emu](https://github.com/commit-collective/djs1000-emu) - Independent emulator under QEMU user mode (Linux / WSL2) with PRO DJ LINK, live sampling and headphone output. GPL-2.0-or-later.
 - [deckbench](https://github.com/commit-collective/deckbench) - Simulated CDJs for testing the DJS-1000's SYNC and MASTER against.
 - [djsvisuals](https://github.com/DirtySecretz/djsvisuals) - DJS-1000 visuals.
+- [app-template (feat/djs1000-v2)](https://github.com/jpanneton/app-template/tree/feat/djs1000-v2) - Starting point for your own apps on the DJS-1000 and SP-16, launched from a USB stick by the community boot menu: pads, keys, encoders, touch screen, LEDs, every audio output, DIN / USB MIDI, OpenGL ES; one build for both units. Branch of a fork of freesp16's app-template. AGPL-3.0.
 
 ## TORAIZ SP-16
 
@@ -47,6 +48,8 @@ rights reserved (read and cite, don't copy).
 - [DriftNet](https://github.com/hdslave/DriftNet) - Mac app and 16-channel CoreAudio device for recording an SP-16 running DriftOS over SPante. Apache-2.0.
 - [hdslave-Synths-and-Drum-Machines](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines) - Ten instruments and an effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Own free-use plug-in licence.
 - [sp16-tracker](https://github.com/adamcathersides/sp16-tracker) - WIP tracker mode for the SP-16, based on freesp16. AGPL-3.0.
+- [bootmenu](https://github.com/freesp16/bootmenu) - Community boot menu: launch the official software or community apps from a USB stick; nothing installed on the unit.
+- [track16](https://github.com/oldwired/track16) - Tracker-module player (MOD, S3M, XM, IT) to perform with: pad modes for mutes, loops and instruments, channels on OUT 3-8 and through the analog filter, MIDI out, pattern "rain" on the screen. Runs from the boot menu. GPL-3.0.
 - [sp16plugins](https://github.com/hdslave/sp16plugins) - App-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit. MIT.
 - [kerf](https://github.com/hdslave/kerf) - Monophonic subtractive synth built to sp16plugins, tuned to the SP-16's i.MX 6 cores. No licence stated.
 - [PRO8-SP16](https://github.com/hdslave/PRO8-SP16) - SP-16 port of mtzvfilm's PRO-800 polysynth emulation for DriftOS, plus desktop CLAP / VST3 / AU. GPL-3.0.
