@@ -109,6 +109,7 @@ These change the software on a real unit. Read each project's warnings; a failed
 
 - [booth](https://github.com/jwilkins/booth) - Writes CDJ USB drives without rekordbox, in both the legacy and the newer on-drive format.
 - [rbxport](https://github.com/chrisle/rbxport) - Music library manager with USB export and DJ Link.
+- [Dubcrate](https://github.com/martincurkovic/Dubcrate) - Plans, burns and labels audio and MP3 CDs for CDJs from a rekordbox library, and syncs cues and waveforms to the CDJ-1000MK3's SD card (macOS, Linux, Windows). GPL-3.0-or-later.
 - [dj-usb-tkit](https://github.com/haivala/dj-usb-tkit) - Local-first library manager: analyse, convert and export playlists to USB for CDJ / XDJ and Engine DJ players, and repair broken drives.
 - [vdj-ui](https://github.com/teknopaul/vdj-ui) - Linux rekordbox alternative in C++ / Qt: playlists, beat grids, waveforms, "virtual pendrives" exported to Nexus-era sticks; also joins DJ Link as a virtual deck (become MASTER, sync MIDI gear such as a 909 to the CDJs, serve PC folders as a stick, pull live grid and cue edits). GPL-3.0.
 - [rekordpod](https://github.com/spreadsheetrizzard/rekordpod) - Turns a Rockbox-capable iPod Classic (6th / 7th gen) into a "smart DJ drive": browse, preview, edit cues and grids, rate and build playlists on the iPod, written back to `export.pdb` + ANLZ; plugs into players as a USB stick. Legacy Device Library only. Rockbox fork (GPL).
