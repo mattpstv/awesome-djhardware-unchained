@@ -35,6 +35,7 @@ rights reserved (read and cite, don't copy).
 - [djs1000-emulator](https://github.com/noturderek/djs1000-emulator) - DJS-1000 port of the SP-16 emulator. Unlicense.
 - [DJS-1000 emulator (Commit Collective)](https://github.com/commit-collective/djs1000-emulator) - Runs the stock DJS-1000 and TORAIZ SP-16 applications with a virtual panel and scripted testing. The Linux backend runs natively on Linux, in WSL2 on Windows, or in a Lima VM on Apple Silicon. GPL-2.0-or-later.
 - [Deckbench](https://github.com/commit-collective/deckbench) - Pro DJ Link test bench with simulated decks and a mixer, real-player monitoring, and repeatable test scenarios. MIT or Apache-2.0.
+- [Rephrase](https://github.com/commit-collective/rephrase) - Live-remixing instrument: catches phrases of the set from LINE IN, cut on the input deck's beats over PRO DJ LINK, and plays them back on the pads on the master deck's bars. Runs from the boot menu. AGPL-3.0.
 - [djsvisuals](https://github.com/DirtySecretz/djsvisuals) - DJS-1000 visuals.
 - [app-template (feat/djs1000-v2)](https://github.com/jpanneton/app-template/tree/feat/djs1000-v2) - Starting point for your own apps on the DJS-1000 and SP-16, launched from a USB stick by the community boot menu: pads, keys, encoders, touch screen, LEDs, every audio output, DIN / USB MIDI, OpenGL ES; one build for both units. Branch of a fork of freesp16's app-template. AGPL-3.0.
 
@@ -42,16 +43,21 @@ rights reserved (read and cite, don't copy).
 
 - [sp16-emulator](https://github.com/noturderek/sp16-emulator) - Runs the SP-16's own firmware update on a computer, with a virtual panel. Unlicense.
 - [PioneerSP16FirmwareResearch](https://github.com/mtaylortech/PioneerSP16FirmwareResearch) - Archived research notes: update format, `.prj` parser, MIDI chart, bit-exact models of four 1.60 effects, symbols and a QEMU board emulator. MIT / CC BY 4.0.
-- [freesp16](https://github.com/freesp16/freesp16) - Free sampler and groovebox app that runs on the SP-16 from a USB stick, without flashing, and on Linux. AGPL-3.0. ([hdslave fork](https://github.com/hdslave/freesp16))
+- [freesp16](https://github.com/freesp16/freesp16) - Free sampler and groovebox app that runs on the SP-16 from a USB stick, without flashing, and on Linux. AGPL-3.0. ([hdslave fork](https://github.com/hdslave/freesp16), [opensp: a copy of v0.5](https://github.com/mtslp/opensp))
 - [DriftOS](https://github.com/hdslave/DriftOS) - Open-source sampler and groovebox OS for the SP-16 (and Linux). AGPL-3.0.
 - [SPante](https://github.com/hdslave/SPante) - Network audio for the SP-16: paired 16-track RTP / L24 transport, receiver engine and test tools for DriftOS and DriftNet. Apache-2.0.
 - [DriftNet](https://github.com/hdslave/DriftNet) - Mac app and 16-channel CoreAudio device for recording an SP-16 running DriftOS over SPante. Apache-2.0.
+- [EMBER16](https://github.com/spember16/ember16) - App for the SP-16 that keeps the stock 1.60 look and workflow and adds features on top; runs from a USB stick, nothing flashed. AGPL-3.0. ([site and manual](https://github.com/spember16/ember16-site))
+- [ember16-bridge](https://github.com/spember16/ember16-bridge) - EMBERLINE Bridge: receives EMBER16's network audio (VBAN or AES67-style RTP) on Windows or Mac and plays it to any audio device, for recording. AGPL-3.0.
 - [hdslave-Synths-and-Drum-Machines](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines) - Ten instruments and an effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Own free-use plug-in licence.
 - [sp16-tracker](https://github.com/adamcathersides/sp16-tracker) - WIP tracker mode for the SP-16, based on freesp16. AGPL-3.0.
 - [bootmenu](https://github.com/freesp16/bootmenu) - Community boot menu: launch the official software or community apps from a USB stick; nothing installed on the unit.
+- [newkernel](https://github.com/labestiaroot/newkernel) - RAM-only mainline Linux 6.12 LTS (real-time preemption, etnaviv) for the SP-16, started from a USB stick through the boot menu; power-cycle without the stick for stock. GPL-2.0.
 - [track16](https://github.com/oldwired/track16) - Tracker-module player (MOD, S3M, XM, IT) to perform with: pad modes for mutes, loops and instruments, channels on OUT 3-8 and through the analog filter, MIDI out, pattern "rain" on the screen. Runs from the boot menu. GPL-3.0.
 - [sp16plugins](https://github.com/hdslave/sp16plugins) - App-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit. MIT.
 - [kerf](https://github.com/hdslave/kerf) - Monophonic subtractive synth built to sp16plugins, tuned to the SP-16's i.MX 6 cores. No licence stated.
+- [vibe-verb](https://github.com/nachtaktiv303/vibe-verb) - Stereo FDN hall reverb effect built to sp16plugins. MIT.
+- [macro-osc](https://github.com/nachtaktiv303/macro-osc) - Polyphonic Plaits macro-oscillator synth (all 24 engines) built to sp16plugins. MIT.
 - [PRO8-SP16](https://github.com/hdslave/PRO8-SP16) - SP-16 port of mtzvfilm's PRO-800 polysynth emulation for DriftOS, plus desktop CLAP / VST3 / AU. GPL-3.0.
 
 ## TORAIZ SQUID
@@ -80,12 +86,14 @@ Same approach as the TORAIZ emulators: the unit's own firmware under QEMU.
 - [cdj2000-emulator](https://github.com/cdj2k-revival/cdj2000-emulator) - CDJ-2000 on emulated processors.
 - [cdj-nxs2-qemu](https://github.com/Stijn-Jacobs/cdj-nxs2-qemu) - CDJ-2000NXS2 with all three processors, its DSP's own sound, DJ Link MASTER / SYNC between two decks and MIDI controller input; seven older CDJs and XDJs experimental (Windows, Linux, macOS). GPL-2.0-or-later.
 - [xdj-az-emu](https://github.com/Kyle-Hosman/xdj-az-emu) - XDJ-AZ developer emulator, built on cdj3k-emu, for building and testing AZ-MODS community mods without a deck. GPL-3.0.
+- [xdj1000mk2-emulator](https://github.com/Typiqally/xdj1000mk2-emulator) - XDJ-1000MK2 research emulator for macOS: QEMU SH-4A, a C674x DSP model and a Rust desktop UI; firmware 1.45 boots and draws its screen. GPL-2.0.
 
 ### Firmware research
 
 - [1500X-Research](https://github.com/DRCRecoveryData/1500X-Research) - CDJ-1500X firmware and GPL source analysis log.
 - [xdj-rx-tools](https://github.com/thomas-alrek/xdj-rx-tools) - XDJ-RX firmware notes; the unmodified firmware boots to its UI in QEMU.
 - [pioneer-dj-usb-shell](https://github.com/Thomas-Geraghty/pioneer-dj-usb-shell) - The USB debug shell in stock CDJ-2000NXS, CDJ-2000NXS2 and XDJ-1000MK2 firmware: command protocol, memory reads and writes, live patching (tested on an XDJ-1000MK2).
+- [CDJHidProtocol](https://github.com/Swiftb0y/CDJHidProtocol) - CDJ-2000NXS2 HID protocol documentation, including the handshake that unlocks HID control and audio channels for software. GFDL-1.3.
 
 ### Mods
 
@@ -93,15 +101,20 @@ These change the software on a real unit. Read each project's warnings; a failed
 
 - [cdj3k-mods](https://github.com/nsaintot/cdj3k-mods) - Quality-of-life features for the CDJ-3000.
 - [cueline](https://github.com/feers77/cueline) - CDJ-2000NXS2 custom firmware UI in the CDJ-3000 style: 60 fps waveforms, KEY SHIFT / KEY SYNC, Link Cue previews; built by you from the official 1.87 update, back to stock any time; no Pioneer files included. Apache-2.0.
+- [freedj-boot](https://github.com/audiodestrukt/freedj-boot) - Prototype community boot menu for the CDJ-3000 in the freesp16 style, tested in cdj3k-emu; not yet installable on a real deck. No licence stated.
 - [xdj-az-mods](https://github.com/Kyle-Hosman/xdj-az-mods) - XDJ-AZ root and community mods.
 - [az-mods-sdk](https://github.com/Kyle-Hosman/az-mods-sdk) - SDK for writing AZ-MODS community mods: header, build container, template mod, packer and guidelines. GPL-3.0.
 - [az-mods-index](https://github.com/Kyle-Hosman/az-mods-index) - The reviewed list of community mod repositories an XDJ-AZ running AZ-MODS shows by default. MIT.
 - [rx3-toolkit](https://github.com/Tratosca/rx3-toolkit) - XDJ-RX3 mods (stems, key shift, sample pads, 32-beat jump, extra browse columns) from a desktop app that prepares the rekordbox USB; nothing flashed.
+- [xdj-rx2-mod](https://github.com/floracerflipit/xdj-rx2-mod) - XDJ-RX2 (1.43) RAM-only mod from a USB stick: FLAC and 32-bit WAV playback, and a Low-Band TAP FX that keeps the bass dry. MPL-2.0.
 - [XZ-Mods](https://github.com/OpticMystic/XZ-Mods) - XDJ-XZ (firmware 1.26) mods from a Windows / Mac desktop app that prepares the USB: stems, 24 display themes, four decks, stem pad shortcuts, Beat Jump pages; beta. MIT.
 - [xdj-xz-toolkit](https://github.com/OpticMystic/xdj-xz-toolkit) - The USB loader builder and on-player code behind XZ-Mods; firmware and keys not included. MIT.
 - [xdj-rr-rrfx](https://github.com/DJJohanLi/xdj-rr-rrfx) - Unlocks 8 Beat FX on the XDJ-RR instead of the stock 3.
 - [XDJ-700-PLUS](https://github.com/lowtrustsociety/XDJ-700-PLUS) - XDJ-700 firmware mod: FLAC (16/24-bit, up to 96 kHz) and 88.2/96 kHz WAV and AIFF, applied with an offline browser patcher. GPL-3.0.
 - [xdj-mod-studio](https://github.com/inter55/xdj-mod-studio) - XDJ-700 mods (RGB waveforms, key shift, stems, beat jump pads, themes) from a Mac / Windows app; nothing flashed, power-cycle for stock.
+- [xdj-1000-mk1-mods](https://github.com/xdj-1000-mk1-mods/xdj-1000-mk1-mods.github.io) - XDJ-1000 (MK1, firmware 1.13) mods from a USB stick: colour and 3-band waveforms, phase meter, beat-jump paging, stems mixer; one small flashed loader enabler, then mods in RAM only. MIT.
+- [xdj-1000mk2-plus](https://github.com/spotdgtl/xdj-1000mk2-plus) - XDJ-1000MK2 firmware upgrade: new touch-screen look, the other player's waveform, key sync, all eight hot cues on one page, full-screen browsing, exFAT. MIT.
+- [xdj-1000mk2-firmware-patcher](https://github.com/AudiEtoffe/xdj-1000mk2-firmware-patcher) - Offline browser patcher that turns the official XDJ-1000MK2 1.45 update into a "2.0": exFAT drives, 3-band waveforms, 32-beat loops, gated hot cues; 88.2 / 96 kHz experimental. GPL-2.0.
 - [opusquadmods](https://github.com/robertpriewe/opusquadmods) - OPUS-QUAD custom firmware: four-deck waveforms, CDJ-3000-style side screens, stems, switchable mods.
 - [DJM-900NXS2-PLUS](https://github.com/lowtrustsociety/DJM-900NXS2-PLUS) - DJM-900NXS2 firmware mod: records the mixer's output to a USB stick in its own USB socket, 16/24-bit WAV with markers and gapless file splits. GPL-3.0.
 
@@ -118,6 +131,8 @@ These change the software on a real unit. Read each project's warnings; a failed
 - [duckbox](https://github.com/dprovder/duckbox) - DuckDB extension: an audio folder becomes a table, analysed, then `COPY`'d to a CDJ-ready USB.
 - [seabass](https://github.com/KDE/seabass) - KDE DJ toolbox: reads and manages libraries across rekordbox, Traktor and other catalogs (OneLibrary read-only). GPL-2.0.
 - [rekordbox-explorer](https://github.com/CarlosFranzetti/rekordbox-explorer) - Browses a rekordbox USB in the web browser, nothing uploaded.
+- [dj-audio-toolkit](https://github.com/Averyano/dj-audio-toolkit) - Mirrors a FLAC / ALAC / hi-res WAV library to CDJ-safe AIFF for older players (CDJ-2000NXS, CDJ-900, XDJ-1000) and updates the playlists; also a lossless checker. MIT.
+- [XDJCatalog](https://github.com/UmbertoEmonds/XDJCatalog) - Mac app that catalogs rekordbox sticks and CDs for the XDJ-R1 and publishes an offline phone page with each track's XDJ number, BPM, key and compatible tracks. MIT.
 - [FableGear](https://github.com/fabledharbinger0993/FableGear) - rekordbox companion: relocating, duplicates, file names, key tagging, volume normalising.
 - [quantizer](https://github.com/deejay-tools/quantizer) - Straightens live-drummer tracks onto a constant BPM and writes the rekordbox grid (macOS, README in Italian). MIT.
 - [overcue-stems-format](https://github.com/OverCue-gg/overcue-stems-format) - Open spec for the stems files OverCue Desktop writes next to a rekordbox export (`/CDJMODS`), with a Python validator, so other players can read them. MIT.
@@ -136,10 +151,12 @@ These change the software on a real unit. Read each project's warnings; a failed
 - [DJM-850Audio](https://github.com/zavorka/DJM-850Audio) - DJM-850 USB audio driver for macOS.
 - [DJMT1Driver](https://github.com/cYpherBass/DJMT1Driver) - DriverKit audio driver for the DJM-T1 on current macOS.
 - [DJM-Rec-for-Android](https://github.com/P2GR/DJM-Rec-for-Android) - Records a set from a DJM's USB audio to an Android phone. MIT.
+- [djm-stems-mapper](https://github.com/lweesa/djm-stems-mapper) - Python MIDI proxy: the DJM-900NXS2's EQ knobs trigger Serato Stems pads by threshold zones (macOS). MIT.
+- [QuadBeat FX](https://github.com/aliammar-byte/DJM--900NXS2-EMULATOR-PLUGIN) - Independent four-channel mixer and Beat FX desktop app in the DJM-900NXS2 style (Windows, macOS). All rights reserved.
 
 ## RMX-1000 and EFX-1000
 
-No projects for the units themselves yet. Software inspired by the RMX-1000:
+No projects for the units themselves yet. Software inspired by them:
 
 - [x-1000](https://github.com/manoelpiovesan/x-1000) - Software X-PAD section with Ableton Link.
 - [AFX-1000](https://github.com/AxelMcKenna/AFX-1000) - RMX-style effects for macOS as AU / VST3.
@@ -147,6 +164,7 @@ No projects for the units themselves yet. Software inspired by the RMX-1000:
 - [RMXXXL](https://github.com/sunskiefer/RMXXXL) - RMX-style remix effect for MPC OS on the Akai Force.
 - [rmx1000](https://github.com/MarvinKropf2/rmx1000) - RMX-style sampler on a DDJ-FLX4's PAD FX 2 mode in rekordbox (README in German).
 - [xpad](https://github.com/ojdvw124/xpad) - X-PAD drum-roll sampler for iPad.
+- [RCO-EFX1000](https://github.com/serigrafiamdp-web/RCO-EFX1000) - Browser effects processor in the EFX-1000 style: beat effects with band selection, a jog break, auto / tap / MIDI-clock BPM, on tab or input audio. No licence stated.
 
 ## DDJ Subcontrollers: DDJ-XP1, DDJ-XP2, DDJ-SP1
 
